@@ -1,0 +1,19 @@
+field,value,format,confidence,verified,last_updated
+first_name,Samuel,text,high,True,2024-01-15
+last_name,McNair,text,high,True,2024-01-15
+full_name,Samuel McNair,text,high,True,2024-01-15
+email,samuelmcnair33@yahoo.com,email,verified,True,2024-01-15
+phone,304-309-8504,phone,verified,True,2024-01-15
+phone_service,verizon,text,high,True,2024-01-15
+address,1650 sw 78th Ave Plantation FL 33324,text,high,True,2024-01-15
+city,Plantation,text,high,True,2024-01-15
+state,Florida,text,high,True,2024-01-15
+zipcode,33324,text,high,True,2024-01-15
+dob,1996-02-03,date_iso,high,True,2024-01-15
+dob_formatted,02/03/1996,date_us,high,True,2024-01-15
+age,30,integer,calculated,True,2024-01-15
+birth_year,1996,integer,high,True,2024-01-15
+birth_month,February,text,high,True,2024-01-15
+salary,98000,integer,high,True,2024-01-15
+salary_formatted,$98000,currency,high,True,2024-01-15
+income_bracket,90k-100k,category,derived,True,2024-01-15

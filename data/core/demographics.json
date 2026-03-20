@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "generated": "2026-03-20T03:48:43.331656",
+    "version": "1.0.0",
+    "license": "CC0-1.0",
+    "author": "Samuel McNair"
+  },
+  "data": {
+    "first_name": "Samuel",
+    "last_name": "McNair",
+    "full_name": "Samuel McNair",
+    "email": "samuelmcnair33@yahoo.com",
+    "phone": "304-309-8504",
+    "phone_service": "verizon",
+    "address": "1650 sw 78th Ave Plantation FL 33324",
+    "city": "Plantation",
+    "state": "Florida",
+    "zipcode": "33324",
+    "dob": "1996-02-03",
+    "age": "30",
+    "salary": "98000"
+  }
+}

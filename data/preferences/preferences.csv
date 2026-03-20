@@ -1,0 +1,12 @@
+category,item,rating,frequency,last_updated
+food,coffee,9,daily,2024-01-15
+food,pizza,8,weekly,2024-01-15
+food,sushi,7,monthly,2024-01-15
+tech,android,9,daily,2024-01-15
+tech,windows,8,daily,2024-01-15
+entertainment,netflix,6,weekly,2024-01-15
+entertainment,youtube,9,daily,2024-01-15
+shopping,amazon,8,monthly,2024-01-15
+shopping,walmart,7,monthly,2024-01-15
+travel,beach,9,yearly,2024-01-15
+travel,mountains,8,yearly,2024-01-15
